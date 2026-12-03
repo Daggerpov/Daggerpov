@@ -16,9 +16,9 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://apps.apple.com/ca/app/spawn/id6738635871"><img src="assets/spawn.webp" alt="Spawn home feed" width="100%"/></a>
-      <br/><b>Spawn</b>: make plans with friends in a few taps instead of an endless group chat.
-      <br/><br/><a href="https://apps.apple.com/ca/app/spawn/id6738635871"><img src="assets/app-store.svg" alt="Download on the App Store" height="40"/></a> <a href="https://play.google.com/store/apps/details?id=com.danielagapov.spawn"><img src="assets/google-play.png" alt="Get it on Google Play" height="40"/></a><br/><a href="https://getspawn.com"><img src="https://img.shields.io/badge/getspawn.com-6D5DFC?style=for-the-badge&logo=googlechrome&logoColor=white" alt="getspawn.com" height="26"/></a> <a href="https://github.com/Daggerpov/Spawn-App-iOS-SwiftUI"><img src="https://img.shields.io/badge/iOS-24292F?style=for-the-badge&logo=github&logoColor=white" alt="iOS" height="26"/></a> <a href="https://github.com/Daggerpov/Spawn-App-Back-End"><img src="https://img.shields.io/badge/Back%20end-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Back end" height="26"/></a>
+      <a href="https://getlazyjobs.com"><img src="assets/lazyjobs.webp" alt="LazyJobs landing page" width="100%"/></a>
+      <br/><img src="assets/lazyjobs-logo.svg" alt="" width="20" height="20" align="top"/> <b>LazyJobs</b>: applies to SWE internships and new-grad jobs for you, then files the replies so your inbox only shows interviews and OAs.
+      <br/><br/><a href="https://getlazyjobs.com"><img src="https://img.shields.io/badge/getlazyjobs.com-1F4D3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="getlazyjobs.com" height="26"/></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://apps.apple.com/ca/app/quote-droplet-daily-quotes/id6455084603"><img src="assets/quote-droplet.webp" alt="Quote Droplet feed" width="100%"/></a>
@@ -28,14 +28,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://apps.apple.com/ca/app/spawn/id6738635871"><img src="assets/spawn.webp" alt="Spawn home feed" width="100%"/></a>
+      <br/><b>Spawn</b>: make plans with friends in a few taps instead of an endless group chat.
+      <br/><br/><a href="https://apps.apple.com/ca/app/spawn/id6738635871"><img src="assets/app-store.svg" alt="Download on the App Store" height="40"/></a> <a href="https://play.google.com/store/apps/details?id=com.danielagapov.spawn"><img src="assets/google-play.png" alt="Get it on Google Play" height="40"/></a><br/><a href="https://getspawn.com"><img src="https://img.shields.io/badge/getspawn.com-6D5DFC?style=for-the-badge&logo=googlechrome&logoColor=white" alt="getspawn.com" height="26"/></a> <a href="https://github.com/Daggerpov/Spawn-App-iOS-SwiftUI"><img src="https://img.shields.io/badge/iOS-24292F?style=for-the-badge&logo=github&logoColor=white" alt="iOS" height="26"/></a> <a href="https://github.com/Daggerpov/Spawn-App-Back-End"><img src="https://img.shields.io/badge/Back%20end-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Back end" height="26"/></a>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://apps.apple.com/ca/app/car-advisor-ai-car-care/id6833314907"><img src="assets/car-advisor.webp" alt="Car Advisor garage screen: a 2015 Jetta under the work lamp, brake fluid refresh up next" width="100%"/></a>
       <br/><b>Car Advisor</b>: works out the service schedule for your exact car and tells you what's due next. Snap a receipt or just ask.
       <br/><br/><a href="https://apps.apple.com/ca/app/car-advisor-ai-car-care/id6833314907"><img src="assets/app-store.svg" alt="Download on the App Store" height="40"/></a> <a href="https://play.google.com/store/apps/details?id=com.danielagapov.caradvisor"><img src="assets/google-play.png" alt="Get it on Google Play" height="40"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://getlazyjobs.com"><img src="assets/lazyjobs.webp" alt="LazyJobs landing page" width="100%"/></a>
-      <br/><img src="assets/lazyjobs-logo.svg" alt="" width="20" height="20" align="top"/> <b>LazyJobs</b>: applies to SWE internships and new-grad jobs for you, then files the replies so your inbox only shows interviews and OAs.
-      <br/><br/><a href="https://getlazyjobs.com"><img src="https://img.shields.io/badge/getlazyjobs.com-1F4D3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="getlazyjobs.com" height="26"/></a>
     </td>
   </tr>
 </table>
