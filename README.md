@@ -54,8 +54,8 @@
     <td align="right">May – Aug 2026</td>
   </tr>
   <tr>
-    <td width="56"><a href="https://www.cambioearth.com/"><img src="assets/logos/cambio.png" alt="Cambio (BGC Engineering)" width="44" height="44"/></a></td>
-    <td><b>Cambio (BGC Engineering)</b><br/>Software Engineer Intern</td>
+    <td width="56"><a href="https://www.cambioearth.com/"><img src="assets/logos/cambio.png" alt="Cambio" width="44" height="44"/></a></td>
+    <td><b>Cambio</b><br/>Software Engineer Intern</td>
     <td align="right">May – Dec 2024</td>
   </tr>
   <tr>
