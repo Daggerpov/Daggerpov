@@ -85,18 +85,3 @@
       </picture>
   </a>
 </p>
-
-<br/>
-
-<!-- <div style="display: flex; justify-content: space-between; padding: 20px;">
-
-<div style="display: flex; flex-direction: column; align-items: flex-end;"> -->
-
-<div align="center">
-
-<img align="left" alt="Daniel Agapov's Top Languages" src="https://github-readme-stats-daggerpovs-projects.vercel.app/api/top-langs?username=Daggerpov&card_width=200px&show_icons=true&langs_count=16&hide_progress=true&hide=PLpgSQL,PowerShell,Starlark,Roff,HTML,css&theme=tokyonight&layout=compact" /> 
-<img align="right" alt="Daniel Agapov's GitHub Stats" src="https://github-readme-stats-daggerpovs-projects.vercel.app/api?username=Daggerpov&show_icons=true&hide_rank=true&number_format=long&include_all_commits=true&hide=contribs&theme=tokyonight&layout=compact"/>
-
-</div>
-
-<br clear="all"/>
