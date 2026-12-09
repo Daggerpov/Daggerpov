@@ -1,87 +1,62 @@
-<!-- target="_blank" doesn't appear to work in this markdown language, and neither do rel="external" or onclick="window.open(this.href,'_blank');return false;"!-->
+<a href="https://www.danielagapov.com"><img src="assets/readme/hero.png" alt="Daniel Agapov: studying computer science, working internships, and building apps on the side. Preview of danielagapov.com" width="100%"/></a>
 
-<h2>Hey, welcome to my GitHub portfolio!
-    <a href="https://www.danielagapov.com">
-      <img align="right" src="https://img.shields.io/badge/danielagapov.com-b4532a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="danielagapov.com" height="40"/></a>
-    <a href="https://www.linkedin.com/in/danielagapov" target="_blank">
-      <img align="right" src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" height="40"/>   </a>
-<!--     <a href="https://www.instagram.com/ldh_codeclub/" target="_blank">
-      <img align="right" src=https://img.shields.io/badge/LDH_CodeClub-E4405F?style=for-the-badge&logo=instagram&logoColor=white alt=linkedin style="margin-bottom: 5px;" height="40"/> -->
-    </a>
-</h2>
+<p align="center">
+  <a href="https://www.danielagapov.com"><b>danielagapov.com</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/danielagapov">LinkedIn</a>
+</p>
 
-<!-- Apps: preview cards made from the screenshots on danielagapov.com -->
-<h3 align="center">Apps I've built</h3>
+<br/>
+
+## Apps
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://getlazyjobs.com"><img src="assets/lazyjobs.webp" alt="LazyJobs landing page" width="100%"/></a>
-      <br/><img src="assets/lazyjobs-logo.svg" alt="" width="20" height="20" align="top"/> <b>LazyJobs</b>: applies to SWE internships and new-grad jobs for you, then files the replies so your inbox only shows interviews and OAs.
-      <br/><br/><a href="https://getlazyjobs.com"><img src="https://img.shields.io/badge/getlazyjobs.com-1F4D3A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="getlazyjobs.com" height="26"/></a>
+      <a href="https://getlazyjobs.com"><img src="assets/readme/lazyjobs.png" alt="LazyJobs: applies to SWE jobs for you" width="100%"/></a>
+      <p align="center"><a href="https://getlazyjobs.com">getlazyjobs.com</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://apps.apple.com/ca/app/quote-droplet-daily-quotes/id6455084603"><img src="assets/quote-droplet.webp" alt="Quote Droplet feed" width="100%"/></a>
-      <br/><b>Quote Droplet</b>: daily quotes on your home screen through widgets. 5,000+ downloads.
-      <br/><br/><a href="https://apps.apple.com/ca/app/quote-droplet-daily-quotes/id6455084603"><img src="assets/app-store.svg" alt="Download on the App Store" height="40"/></a> <a href="https://play.google.com/store/apps/details?id=com.danielagapov.quotedroplet"><img src="assets/google-play.png" alt="Get it on Google Play" height="40"/></a><br/><a href="https://github.com/Daggerpov/Quote-Droplet-iOS"><img src="https://img.shields.io/badge/iOS-24292F?style=for-the-badge&logo=github&logoColor=white" alt="iOS" height="26"/></a> <a href="https://github.com/Daggerpov/Quote-Droplet-Mac"><img src="https://img.shields.io/badge/macOS-24292F?style=for-the-badge&logo=github&logoColor=white" alt="macOS" height="26"/></a> <a href="https://github.com/Daggerpov/Quote-Dropper"><img src="https://img.shields.io/badge/API-24292F?style=for-the-badge&logo=github&logoColor=white" alt="API" height="26"/></a>
+      <a href="https://apps.apple.com/ca/app/quote-droplet-daily-quotes/id6455084603"><img src="assets/readme/quote-droplet.png" alt="Quote Droplet: daily quotes on your home screen" width="100%"/></a>
+      <p align="center">
+        <a href="https://apps.apple.com/ca/app/quote-droplet-daily-quotes/id6455084603">App Store</a> ·
+        <a href="https://play.google.com/store/apps/details?id=com.danielagapov.quotedroplet">Google Play</a> ·
+        <a href="https://github.com/Daggerpov/Quote-Droplet-iOS">iOS code</a> ·
+        <a href="https://github.com/Daggerpov/Quote-Droplet-Mac">macOS code</a> ·
+        <a href="https://github.com/Daggerpov/Quote-Dropper">API</a>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://apps.apple.com/ca/app/spawn/id6738635871"><img src="assets/spawn.webp" alt="Spawn home feed" width="100%"/></a>
-      <br/><b>Spawn</b>: make plans with friends in a few taps instead of an endless group chat.
-      <br/><br/><a href="https://apps.apple.com/ca/app/spawn/id6738635871"><img src="assets/app-store.svg" alt="Download on the App Store" height="40"/></a> <a href="https://play.google.com/store/apps/details?id=com.danielagapov.spawn"><img src="assets/google-play.png" alt="Get it on Google Play" height="40"/></a><br/><a href="https://getspawn.com"><img src="https://img.shields.io/badge/getspawn.com-6D5DFC?style=for-the-badge&logo=googlechrome&logoColor=white" alt="getspawn.com" height="26"/></a> <a href="https://github.com/Daggerpov/Spawn-App-iOS-SwiftUI"><img src="https://img.shields.io/badge/iOS-24292F?style=for-the-badge&logo=github&logoColor=white" alt="iOS" height="26"/></a> <a href="https://github.com/Daggerpov/Spawn-App-Back-End"><img src="https://img.shields.io/badge/Back%20end-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Back end" height="26"/></a>
+      <a href="https://apps.apple.com/ca/app/spawn/id6738635871"><img src="assets/readme/spawn.png" alt="Spawn: plans with friends, fast" width="100%"/></a>
+      <p align="center">
+        <a href="https://apps.apple.com/ca/app/spawn/id6738635871">App Store</a> ·
+        <a href="https://play.google.com/store/apps/details?id=com.danielagapov.spawn">Google Play</a> ·
+        <a href="https://getspawn.com">getspawn.com</a> ·
+        <a href="https://github.com/Daggerpov/Spawn-App-iOS-SwiftUI">iOS code</a> ·
+        <a href="https://github.com/Daggerpov/Spawn-App-Back-End">Back end</a>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://apps.apple.com/ca/app/car-advisor-ai-car-care/id6833314907"><img src="assets/car-advisor.webp" alt="Car Advisor garage screen: a 2015 Jetta under the work lamp, brake fluid refresh up next" width="100%"/></a>
-      <br/><b>Car Advisor</b>: works out the service schedule for your exact car and tells you what's due next. Snap a receipt or just ask.
-      <br/><br/><a href="https://apps.apple.com/ca/app/car-advisor-ai-car-care/id6833314907"><img src="assets/app-store.svg" alt="Download on the App Store" height="40"/></a> <a href="https://play.google.com/store/apps/details?id=com.danielagapov.caradvisor"><img src="assets/google-play.png" alt="Get it on Google Play" height="40"/></a>
+      <a href="https://apps.apple.com/ca/app/car-advisor-ai-car-care/id6833314907"><img src="assets/readme/car-advisor.png" alt="Car Advisor: what your car needs next" width="100%"/></a>
+      <p align="center">
+        <a href="https://apps.apple.com/ca/app/car-advisor-ai-car-care/id6833314907">App Store</a> ·
+        <a href="https://play.google.com/store/apps/details?id=com.danielagapov.caradvisor">Google Play</a>
+      </p>
     </td>
   </tr>
 </table>
 
-<h3 align="center">Experience</h3>
+## Experience
 
-<table align="center">
+<a href="https://www.danielagapov.com"><img src="assets/readme/experience.png" alt="Squarepoint Capital (Quantitative Developer Intern, Sep–Dec 2026), Amazon (SDE Intern, May–Aug 2026), Cambio (SWE Intern, May–Dec 2024), Ciena (SWE Intern, May–Aug 2023), UBC Men's Mental Health Club (Co-President, 2025–26), UBC (B.Sc. Computer Science, Minor in Philosophy, 2022–27)" width="100%"/></a>
+
+## Extras
+
+<table>
   <tr>
-    <td width="56"><a href="https://www.squarepoint-capital.com"><img src="assets/logos/squarepoint.png" alt="Squarepoint Capital" width="44" height="44"/></a></td>
-    <td><b>Squarepoint Capital</b><br/>Quantitative Developer Intern</td>
-    <td align="right">Sep – Dec 2026</td>
-  </tr>
-  <tr>
-    <td width="56"><a href="https://www.amazon.jobs"><img src="assets/logos/amazon.png" alt="Amazon" width="44" height="44"/></a></td>
-    <td><b>Amazon</b><br/>Software Development Engineer Intern</td>
-    <td align="right">May – Aug 2026</td>
-  </tr>
-  <tr>
-    <td width="56"><a href="https://www.cambioearth.com/"><img src="assets/logos/cambio.png" alt="Cambio" width="44" height="44"/></a></td>
-    <td><b>Cambio</b><br/>Software Engineer Intern</td>
-    <td align="right">May – Dec 2024</td>
-  </tr>
-  <tr>
-    <td width="56"><a href="https://www.ciena.com"><img src="assets/logos/ciena.png" alt="Ciena" width="44" height="44"/></a></td>
-    <td><b>Ciena</b><br/>Software Engineer Intern</td>
-    <td align="right">May – Aug 2023</td>
-  </tr>
-  <tr>
-    <td width="56"><a href="https://ubcmmhc.com"><img src="assets/logos/mmhc.png" alt="UBC Men’s Mental Health Club" width="44" height="44"/></a></td>
-    <td><b>UBC Men’s Mental Health Club</b><br/>Co-President</td>
-    <td align="right">2025 – 26</td>
-  </tr>
-  <tr>
-    <td width="56"><a href="https://www.ubc.ca"><img src="assets/logos/ubc.png" alt="University of British Columbia" width="44" height="44"/></a></td>
-    <td><b>University of British Columbia</b><br/>B.Sc. Major in Computer Science, Minor in Philosophy</td>
-    <td align="right">2022 – 2027</td>
+    <td width="50%" valign="top"><a href="https://danielagapov.notion.site/learning-software-engineering-5e2294e8ffa342b0bd103aafee808f99"><img src="assets/readme/learning.png" alt="Learning software engineering, in Notion" width="100%"/></a></td>
+    <td width="50%" valign="top"><a href="https://ubcmmhc.com/blog/creativity-over-consumption"><img src="assets/readme/writing.png" alt="Choosing Creativity Over Consumption, a talk" width="100%"/></a></td>
   </tr>
 </table>
-
-<p align="center"><a href="https://www.danielagapov.com"><img src="https://img.shields.io/badge/More%20on%20danielagapov.com-b4532a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="More on danielagapov.com" height="26"/></a></p>
-
-
-<p align="center">
-  <a href="https://danielagapov.notion.site/learning-software-engineering-5e2294e8ffa342b0bd103aafee808f99?source=copy_link" target="_blank">
-      <picture>
-    <img src="https://github.com/user-attachments/assets/f3a830eb-ac9c-40c3-8232-48f2f28b299b" height="40%" width="55% style="border-radius: 12px; display: block;">
-      </picture>
-  </a>
-</p>
