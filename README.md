@@ -70,7 +70,7 @@
   </tr>
   <tr>
     <td width="56"><a href="https://www.ubc.ca"><img src="assets/logos/ubc.png" alt="University of British Columbia" width="44" height="44"/></a></td>
-    <td><b>University of British Columbia</b><br/>BSc, Computer Science</td>
+    <td><b>University of British Columbia</b><br/>B.Sc. Major in Computer Science, Minor in Philosophy</td>
     <td align="right">2022 – 2027</td>
   </tr>
 </table>
