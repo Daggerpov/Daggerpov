@@ -1,6 +1,8 @@
-<a href="https://www.danielagapov.com"><img src="assets/readme/hero.png" alt="See my personal site: danielagapov.com" width="100%"/></a>
+# Personal Site
 
-<br/>
+<a href="https://www.danielagapov.com"><img src="assets/readme/hero.png" alt="Preview of danielagapov.com" width="100%"/></a>
+
+# Apps
 
 <a href="https://getlazyjobs.com"><img src="assets/readme/lazyjobs.png" alt="LazyJobs: your job hunt, on autopilot" width="100%"/></a>
 
