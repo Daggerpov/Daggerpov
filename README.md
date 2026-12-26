@@ -1,8 +1,4 @@
-<a href="https://www.danielagapov.com"><img src="assets/readme/hero.png" alt="Daniel Agapov: studying computer science, working internships, and building apps on the side. Preview of danielagapov.com" width="100%"/></a>
-
-<br/>
-
-<a href="https://www.danielagapov.com/timeline"><img src="assets/readme/timeline.png" alt="Timeline: UBC Computer Science and Philosophy; Ciena, Cambio, Amazon and Squarepoint; LDH Code Club and UBC Men's Mental Health Club; Quote Droplet, Spawn, LazyJobs and Car Advisor" width="100%"/></a>
+<a href="https://www.danielagapov.com"><img src="assets/readme/hero.png" alt="Daniel Agapov: preview of danielagapov.com" width="100%"/></a>
 
 <br/>
 
