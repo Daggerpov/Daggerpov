@@ -1,4 +1,4 @@
-<a href="https://www.danielagapov.com"><img src="assets/readme/hero.png" alt="Daniel Agapov: preview of danielagapov.com" width="100%"/></a>
+<a href="https://www.danielagapov.com"><img src="assets/readme/hero.png" alt="See my personal site: danielagapov.com" width="100%"/></a>
 
 <br/>
 
